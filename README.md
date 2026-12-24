@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/jal-khunt/leet-code/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/jal-khunt/leet-code/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/jal-khunt/leet-code/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/jal-khunt/leet-code/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/jal-khunt/leet-code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jal-khunt/leet-code/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/jal-khunt/leet-code/tree/master/0877-stone-game) |
@@ -412,4 +413,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/jal-khunt/leet-code/tree/master/0229-majority-element-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/jal-khunt/leet-code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
