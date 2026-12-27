@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jal-khunt/leet-code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0229-majority-element-ii](https://github.com/jal-khunt/leet-code/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jal-khunt/leet-code/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/jal-khunt/leet-code/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/jal-khunt/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/jal-khunt/leet-code/tree/master/0455-assign-cookies) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/jal-khunt/leet-code/tree/master/0013-roman-to-integer) |
 | [0229-majority-element-ii](https://github.com/jal-khunt/leet-code/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0721-accounts-merge](https://github.com/jal-khunt/leet-code/tree/master/0721-accounts-merge) |
 | [1331-rank-transform-of-an-array](https://github.com/jal-khunt/leet-code/tree/master/1331-rank-transform-of-an-array) |
 | [1386-cinema-seat-allocation](https://github.com/jal-khunt/leet-code/tree/master/1386-cinema-seat-allocation) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/jal-khunt/leet-code/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/jal-khunt/leet-code/tree/master/0056-merge-intervals) |
 | [0229-majority-element-ii](https://github.com/jal-khunt/leet-code/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/jal-khunt/leet-code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/jal-khunt/leet-code/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jal-khunt/leet-code/tree/master/0628-maximum-product-of-three-numbers) |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/jal-khunt/leet-code/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/jal-khunt/leet-code/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/jal-khunt/leet-code/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/jal-khunt/leet-code/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/jal-khunt/leet-code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/jal-khunt/leet-code/tree/master/0628-maximum-product-of-three-numbers) |
@@ -196,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jal-khunt/leet-code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jal-khunt/leet-code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/jal-khunt/leet-code/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/jal-khunt/leet-code/tree/master/0410-split-array-largest-sum) |
 | [0875-koko-eating-bananas](https://github.com/jal-khunt/leet-code/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/jal-khunt/leet-code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -349,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/jal-khunt/leet-code/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/jal-khunt/leet-code/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/jal-khunt/leet-code/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/jal-khunt/leet-code/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
